@@ -1,0 +1,7 @@
+Group,CV_ROC_AUC
+Baseline,0.8801928320633499
+ + Group A (Charges),0.8796153630658898
+ + Group B (Polarizability),0.877131798147318
+ + Group C (HOMO-LUMO),0.877813854026595
+ + Group D (Electronic Env),0.878923595547587
+ + Group E (Electronegativity),0.878057578813686

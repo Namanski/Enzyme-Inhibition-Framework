@@ -1,0 +1,14 @@
+{
+    "paired_t_test": {
+        "t_statistic": 111.23023142815818,
+        "p_value": 3.9176524582207396e-08
+    },
+    "bootstrap_permutation": {
+        "p_value": 0.684
+    },
+    "mcnemars_test": {
+        "chi2_statistic": 0.16666666666666666,
+        "p_value": 0.6830913983096086
+    },
+    "cohens_d": 49.74367172527904
+}
